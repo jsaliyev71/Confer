@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confer - Conference Event HTML Template</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/font.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <a href="#" id="goTop" class="position-fixed pinkBg bottom-0 end-0 rounded-circle">
+    </a>
+    <header class="bottom">
+        <nav class="navBg height105 w-100 position-fixed d-flex">
+            <div class="container d-flex justify-content-between align-items-center">
+                <a class="navbar-brand" href="#">
+                    <img id="logoimg" src="img/logo.webp" alt="" />
+                </a>
+                <button onclick="openMenu()" class="navbar-toggler d-lg-none d-block text-light fs-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div id="navbar" class="whiteA d-lg-flex justify-content-end align-items-center pinkHover">
+                    <menu class="font16 d-lg-flex ">
+                        <div class="d-flex justify-content-end">
+                            <button onclick="openMenu()" class="border-0 bg-transparent d-lg-none mTB20 pLR20 font25"><i class="fa-solid fa-xmark"></i></button>
+                        </div>
+                        <li class="pLR20 lGrayBg navitm"><a class="pink" href="#">HOME</a></li>
+                        <li id="dropJ" class="dropJ position-relative lGrayBg">
+                            <div class="d-flex justify-content-between">
+                                <a class="pLR20 navitm">PAGES<i class="dropdown-toggle pink d-none d-lg-inline p-1"></i></a>
+                                <button onclick="openDrop()" class="d-lg-none border-0 bg-transparent mx-3 button-dark"><i id="micon" class="menuIcon dropdown-toggle text-light gBlueBg"></i></button>
+                           </div>
+                            <ul id="drop1" class="font14 blackA dropMenu dropMenuJ whiteBg">
+                                <li class="border-bottom border-light"><a class="" href="#">- HOME</a></li>
+                                <li class="border-bottom border-light"><a class="" href="#sec1">- ABOUT US</a></li>
+                                <li class="border-bottom border-light"><a class="" href="#sec2">- SPEAKERS</a></li>
+                                <li class="border-bottom border-light"><a class="" href="#sec3">- SCHEDULE</a></li>
+                                <li class="border-bottom border-light"><a class="" href="#sec4">- TICKETS</a></li>
+                                <li class="border-bottom border-light"><a class="" href="#sec6">- BLOG</a></li>
+                                <li class="border-bottom border-light"><a class="" href="#">- SINGLE BLOG</a></li>
+                                <li class="border-bottom border-light"><a class="" href="#sec7">- CONTACT</a></li>
+                                <li id="dropJ2" class="dropJ2 font14 position-relative">
+                                    <div class="d-flex justify-content-between">
+                                        <a class="font14">- DROPDOWN</a>
+                                        <span class="font14 p-2 pink d-none d-lg-block"><i class="fa-regular fa-circle-right"></i></span>
+                                        <button onclick="openDrop2()" class="d-lg-none border-0 bg-transparent mx-3 button-dark"><i id="micon2" class="menuIcon dropdown-toggle text-light gBlueBg"></i></button>
+                                    </div>
+                                    <ul id="drop2" class="dropMenu dropMenuJ2 whiteBg">
+                                        <li><a class="border-bottom border-light" href="#">- DROPDOWN ITEM</a></li>
+                                        <li><a class="border-bottom border-light" href="#">- DROPDOWN ITEM</a></li>
+                                        <li><a class="border-bottom border-light" href="#">- DROPDOWN ITEM</a></li>
+                                        <li><a class="border-bottom border-light" href="#">- DROPDOWN ITEM</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="pLR20 lGrayBg navitm"><a class="" href="#sec2">SPEAKERS</a></li>
+                        <li class="pLR20 lGrayBg navitm"><a class="" href="#sec6">BLOG</a></li>
+                        <li class="pLR20 lGrayBg navitm"><a class="" href="#sec7">CONTACT</a></li>
+                    </menu>
+                    <button class="btn linearBtn linearBg font14 f-right position-relative m-2" type="submit">
+                        <div class="linearBtnA position-absolute top-0 start-0"></div>
+                        <span class="position-relative">GET TICKETS <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner layer">
+                <div id="slideimg1" class="carousel-item vh-slide active">
+                    <div id="headcon" class="container position-relative z-2 text-light d-flex flex-column align-items-end text-end col-sm-11">
+                        <span id="after"></span>
+                        <h2 class="headText">SCIENCE CONFERENCE</h2>
+                        <h6 class="font14 mb-4 p-2 px-4 ms-3">SHANGRI-LA HOTEL, BANGKOK, BANGKOK, THAILAND</h6>
+                        <button class="btn linearBtn linearBg font14 f-right position-relative m-2" type="submit">
+                            <div class="linearBtnA position-absolute top-0 start-0"></div>
+                            <span class="position-relative">MORE INFORMATION <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                        </button>
+                    </div>
+                </div>
+                <div id="slideimg2" class="carousel-item vh-slide">
+                    <div id="headcon2" class="container position-relative z-2 text-light d-flex flex-column align-items-center text-center col-sm-12">
+                        <h5>THE EVENT CONSISTENTLY</h5>
+                        <h2 class="headText">OSHA COMPLIANCE</h2>
+                        <div id="slide2con" class="mb-4">
+                            <a class="mx-2" href=""><i class="fa-solid fa-user"></i> January 14, 2019</a>
+                            <a class="mx-2" href=""><i class="fa-solid fa-alarm-clock"></i> Laura Green</a>
+                        </div>
+                        <div>
+                            <button class="btn linearBtn linearBg font14 f-right position-relative m-2" type="submit">
+                                <div class="linearBtnA position-absolute top-0 start-0"></div>
+                                <span class="position-relative">VIEW MORE <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                            </button>
+                            <button class="btn linearBtn linearBg font14 f-right position-relative m-2" type="submit">
+                                <div class="linearBtnA position-absolute top-0 start-0"></div>
+                                <span class="position-relative">GET TICKETS <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev slideBtn z-2" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            </button>
+            <button class="carousel-control-next slideBtn z-2" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            </button>
+            <a href="#main" id="down" class="position-absolute bottom-0 end-50 my-4 text-center z-2">
+                <span class="d-inline-block bg-light rounded-circle"></span>
+            </a>
+        </div>
+    </header>
+    <main id="main">
+        <section id="sec1" class="darkBlueBg text-light py-5">
+            <div id="sec1" class="py-5">
+                <div class="container hideContent">
+                    <div class="row mb-5 d-flex justify-content-center">
+                        <div class="col-md-6 py-4">
+                            <h6 class="font14 pink border-bottom border-secondary d-inline-block py-1 mb-3">ABOUT CONFERENCE</h6>
+                            <h3 class="text-uppercase mb-3 font40-22">Welcome to the Project Management</h3>
+                            <p class="font16 lh-3 mb-4">The Project Management is a platform to learn expert techniques for building successful project teams, creating efficient plans and implementing effective tracking measures to ensure your projects come in on deadline and on budget. In one fast-paced, well-designed day, we’ll cover all the essential elements of project management.</p>
+                            <button class="btn linearBtn linearBg font14 f-right position-relative m-2 hideContent" type="submit">
+                                <div class="linearBtnA position-absolute top-0 start-0"></div>
+                                <span class="position-relative">INTERESTED <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                            </button>
+                        </div>
+                        <div id="imgA" class="col-md-6 mt-2">
+                            <img class="" src="img/picA.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="container hideContent">
+                    <div class="row d-flex justify-content-center">
+                        <div class="col-12 col-md-3 mb-5">
+                            <h6 class="pink font14 ls-2 mb-3 pt-2">CONFERENCE DATE</h6>
+                            <h4 class="text-uppercase font20-20">Count Every Second Until the Event</h4>
+                        </div>
+                        <div id="zeros" class="col-12 col-md-9 d-flex justify-content-evenly align-items-center text-center">
+                            <div class="">
+                                <span class="font62-16 text-light">00</span>
+                                <span class="font18-10">Month</span>
+                            </div>
+                            <div class="">
+                                <span class="font62-16 text-light">00</span>
+                                <span class="font18-10">Days</span>
+                            </div>
+                            <div class="">
+                                <span class="font62-16 text-light">00</span>
+                                <span class="font18-10">Hours</span>
+                            </div>
+                            <div class="">
+                                <span class="font62-16 text-light">00</span>
+                                <span class="font18-10">Minutes</span>
+                            </div>
+                            <div class="">
+                                <span class="font62-16 text-light">00</span>
+                                <span class="font18-10">Seconds</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sec2img" class="rLinearBg pb-4 text-light position-relative">
+            <div id="sec2" class="container py-5 position-relative z-1">
+                <div class="text-center mb-5 py-4">
+                    <p class="font16">OUR SPEAKINGS</p>
+                    <h4 class="font38-26">WHO'S SPEAKING</h4>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 my-3">
+                        <div class="cardImg position-relative">
+                            <img class="w-100" src="img/people1.webp" alt="">
+                            <div class="socialSlide pinkBg position-absolute end-0 p-1 font16">
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <div class="position-absolute bottom-0 m-3">
+                                <h5 class="font20">Albert Barnes</h5>
+                                <p class="pink font16">Founder</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 my-3">
+                        <div class="cardImg position-relative">
+                            <img class="w-100" src="img/people2.webp" alt="">
+                            <div class="socialSlide pinkBg position-absolute end-0 p-1 font16">
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <div class="position-absolute bottom-0 m-3">
+                                <h5 class="font20">Patricia Stanley</h5>
+                                <p class="pink font16">Product Lead</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 my-3">
+                        <div class="cardImg position-relative">
+                            <img class="w-100" src="img/people3.webp" alt="">
+                            <div class="socialSlide pinkBg position-absolute end-0 p-1 font16">
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <div class="position-absolute bottom-0 m-3">
+                                <h5 class="font20">Evelyn Stone</h5>
+                                <p class="pink font16">Photographer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 my-3">
+                        <div class="cardImg position-relative">
+                            <img class="w-100" src="img/people4.webp" alt="">
+                            <div class="socialSlide pinkBg position-absolute end-0 p-1 font16">
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <div class="position-absolute bottom-0 m-3">
+                                <h5 class="font20">Evelyn Stone</h5>
+                                <p class="pink font16">Photographer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 my-3">
+                        <div class="cardImg position-relative">
+                            <img class="w-100" src="img/people5.webp" alt="">
+                            <div class="socialSlide pinkBg position-absolute end-0 p-1 font16">
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <div class="position-absolute bottom-0 m-3">
+                                <h5 class="font20">Susan Hopkins</h5>
+                                <p class="pink font16">UX Manager</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 my-3">
+                        <div class="cardImg position-relative">
+                            <img class="w-100" src="img/people6.webp" alt="">
+                            <div class="socialSlide pinkBg position-absolute end-0 p-1 font16">
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="" class="p-1 d-block"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <div class="position-absolute bottom-0 m-3">
+                                <h5 class="font20">Michael Fowler</h5>
+                                <p class="pink font16">product Design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center sec2btn mt-3">
+                    <button class="btn text-light font14 m-2" type="submit">VIEW ALL SPEAKER <i class="fa-solid fa-arrow-right font12 pL5"></i></button>
+                </div>
+            </div>
+        </section>
+        <section id="sec3" class="darkBlueBg text-light py-5">
+            <div class="container">
+                <div class="text-center mb-4 py-4">
+                    <p class="font16 pink">OUR TIMETABLE</p>
+                    <h4 class="font38-26">SCHEDULE PLAN</h4>
+                </div>
+                <div id="weeks" class="text-center d-flex flex-wrap justify-content-center">
+                    <div class="grayBg border-end p-2 px-3">
+                        <span class="d-block font18-10">MONDAY</span>
+                        <span class="font14-9">January 14, 2019</span>
+                    </div>
+                    <div class="blueBg p-2 gray px-3">
+                        <span class="d-block font18-10">TUESDAY</span>
+                        <span class="font14-9">January 15, 2019</span>
+                    </div>
+                    <div class="blueBg p-2 gray px-3">
+                        <span class="d-block font18-10">WEDNESDAY</span>
+                        <span class="font14-9">January 16, 2019</span>
+                    </div>
+                </div>
+                <div class="my-5">
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center my-4 p-3 sec3itm">
+                        <div class="d-flex align-items-center">
+                            <div class="profileImg p-1">
+                                <img class="" src="img/circle1.webp" alt="">
+                            </div>
+                            <div class="px-2">
+                                <h6 class="font20-14 mb-1">Dealing with Diffecult People</h6>
+                                <p class="font16-12 gray">by <span class="text-light">Gary Armstrong</span> / Ceo of Confer</p>
+                            </div>
+                        </div>
+                        <div class="font16-12 px-2 sec3">
+                            <p class="mb-1"><i class="pink fa-regular fa-clock me-1"></i> 12-14 jan 2019</p>
+                            <p><i class="pink fa-solid fa-map me-1"></i> Mountain resort, Phoenix, USA</p>
+                        </div>
+                        <button class="btn linearBtn linearBg font14 f-right position-relative sec3btn" type="submit">
+                            <div class="linearBtnA position-absolute top-0 start-0"></div>
+                            <span class="position-relative">VIEW MORE <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                        </button>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center my-4 p-3 sec3itm">
+                        <div class="d-flex align-items-center">
+                            <div class="profileImg p-1">
+                                <img class="" src="img/circle2.webp" alt="">
+                            </div>
+                            <div class="px-2">
+                                <h6 class="font20-14 mb-1">Crop Insurance Conference</h6>
+                                <p class="font16-12 gray">by <span class="text-light">Amanda Hundson</span> / Ceo of Confer</p>
+                            </div>
+                        </div>
+                        <div class="font16-12 px-2 sec3">
+                            <p class="mb-1"><i class="pink fa-regular fa-clock me-1"></i> 12-14 jan 2019</p>
+                            <p><i class="pink fa-solid fa-map me-1"></i> Mountain resort, Phoenix, USA</p>
+                        </div>
+                        <button class="btn linearBtn linearBg font14 f-right position-relative sec3btn" type="submit">
+                            <div class="linearBtnA position-absolute top-0 start-0"></div>
+                            <span class="position-relative">VIEW MORE <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                        </button>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center my-4 p-3 sec3itm">
+                        <div class="d-flex align-items-center">
+                            <div class="profileImg p-1">
+                                <img class="" src="img/circle3.webp" alt="">
+                            </div>
+                            <div class="px-2">
+                                <h6 class="font20-14 mb-1">Capdm Executive Conference</h6>
+                                <p class="font16-12 gray">by <span class="text-light">Martha Burke</span> / Ceo of Confer</p>
+                            </div>
+                        </div>
+                        <div class="font16-12 px-2 sec3">
+                            <p class="mb-1"><i class="pink fa-regular fa-clock me-1"></i> 12-14 jan 2019</p>
+                            <p><i class="pink fa-solid fa-map me-1"></i> Mountain resort, Phoenix, USA</p>
+                        </div>
+                        <button class="btn linearBtn linearBg font14 f-right position-relative sec3btn" type="submit">
+                            <div class="linearBtnA position-absolute top-0 start-0"></div>
+                            <span class="position-relative">VIEW MORE <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                        </button>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center my-4 p-3 sec3itm">
+                        <div class="d-flex align-items-center">
+                            <div class="profileImg p-1">
+                                <img class="" src="img/circle4.webp" alt="">
+                            </div>
+                            <div class="px-2">
+                                <h6 class="font20-14 mb-1">Street Food Convention</h6>
+                                <p class="font16-12 gray">by <span class="text-light">Jeffrey Morales</span> / Ceo of Confer</p>
+                            </div>
+                        </div>
+                        <div class="font16-12 px-2 sec3">
+                            <p class="mb-1"><i class="pink fa-regular fa-clock me-1"></i> 12-14 jan 2019</p>
+                            <p><i class="pink fa-solid fa-map me-1"></i> Mountain resort, Phoenix, USA</p>
+                        </div>
+                        <button class="btn linearBtn linearBg font14 f-right position-relative sec3btn" type="submit">
+                            <div class="linearBtnA position-absolute top-0 start-0"></div>
+                            <span class="position-relative">VIEW MORE <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                        </button>
+                    </div>
+                </div>
+                <div id="sec3btn" class="text-center mt-3">
+                    <div class="linearBg d-inline-block">
+                        <button class="btn text-light font14" type="submit">DOWNLOAD SCHEDULTE (PDF)</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sec4" class="text-light position-relative hidden">
+            <div id="sec4img" class=""></div>
+            <div class="container py-5">
+                <div class="text-center mb-4 py-4">
+                    <p class="font16">CHOOSE A TICKET</p>
+                    <h4 class="font38-26">TICKET PRICING</h4>
+                </div>
+                <div class="row d-flex">
+                    <div class="sec4card col-12 col-lg-4 my-3 px-3">
+                        <div class="px-1 text-center bg-light rounded-3">
+                            <h6 class="pinkBg d-inline-block p-2 px-4 rounded-bottom font20">1 DAY PASS</h6>
+                            <div class="my-3">
+                                <img src="img/thing1.webp" alt="">
+                            </div>
+                            <h2 class="text-dark font60 sec4price"><span class="font30 position-relative">$</span>59</h2>
+                            <button class="btn linearBtn linearBg font14 f-right position-relative sec4btn" type="submit">
+                                <div class="linearBtnA position-absolute top-0 start-0"></div>
+                                <span class="position-relative">GET TICKETS <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                            </button>
+                            <div class="text-secondary font16-16 my-4">
+                                <p><i class="pink fa-solid fa-check pb-3"></i> One Day Conference Ticket</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Coffee-break</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Lunch and Networking</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Keynote talk</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Talk to the Editors Session</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sec4card col-12 col-md-6 col-lg-4 my-3 px-3">
+                        <div class="px-1 text-center bg-light rounded-3">
+                            <h6 class="pinkBg d-inline-block p-2 px-4 rounded-bottom font20">FULL PASS</h6>
+                            <div class="my-3">
+                                <img src="img/thing2.webp" alt="">
+                            </div>
+                            <h2 class="text-dark font60 sec4price"><span class="font30 position-relative">$</span>99</h2>
+                            <button class="btn linearBtn linearBg font14 f-right position-relative sec4btn" type="submit">
+                                <div class="linearBtnA position-absolute top-0 start-0"></div>
+                                <span class="position-relative">GET TICKETS <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                            </button>
+                            <div class="text-secondary font16-16 my-4">
+                                <p><i class="pink fa-solid fa-check pb-3"></i> One Day Conference Ticket</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Coffee-break</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Lunch and Networking</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Keynote talk</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Talk to the Editors Session</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sec4card col-12 col-md-6 col-lg-4 my-3 px-3">
+                        <div class="px-1 text-center bg-light rounded-3">
+                            <h6 class="pinkBg d-inline-block p-2 px-4 rounded-bottom font20">GROUP PASS</h6>
+                            <div class="my-3">
+                                <img src="img/thing3.webp" alt="">
+                            </div>
+                            <h2 class="text-dark font60 sec4price"><span class="font30 position-relative">$</span>199</h2>
+                            <button class="btn linearBtn linearBg font14 f-right position-relative sec4btn" type="submit">
+                                <div class="linearBtnA position-absolute top-0 start-0"></div>
+                                <span class="position-relative">GET TICKETS <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                            </button>
+                            <div class="text-secondary font16-16 my-4">
+                                <p><i class="pink fa-solid fa-check pb-3"></i> One Day Conference Ticket</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Coffee-break</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Lunch and Networking</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Keynote talk</p>
+                                <p><i class="pink fa-solid fa-check pb-3"></i> Talk to the Editors Session</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sec5" class="darkBlueBg text-light py-5">
+            <div class="container">
+                <div class="text-center mt-2 py-4">
+                    <p class="font16 pink mb-1">PARTNERS & SPONSORS</p>
+                    <h4 class="font38-26">OFFICIAL SPONSOR</h4>
+                </div>
+                <div class="row mx-auto py-4">
+                    <div id="brands" class="col-12 d-flex flex-wrap justify-content-center">
+                        <div class="">
+                            <img src="img/brand1.webp" alt="">
+                        </div>
+                        <div class="">
+                            <img src="img/brand2.webp" alt="">
+                        </div>
+                        <div class="">
+                            <img src="img/brand3.webp" alt="">
+                        </div>
+                        <div class="">
+                            <img src="img/brand4.webp" alt="">
+                        </div>
+                        <div class="">
+                            <img src="img/brand5.webp" alt="">
+                        </div>
+                        <div class="">
+                            <img src="img/brand6.webp" alt="">
+                        </div>
+                        <div class="">
+                            <img src="img/brand7.webp" alt="">
+                        </div>
+                        <div class="">
+                            <img src="img/brand8.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="row mx-auto d-flex py-5">
+                    <div class="px-2 commentWidth">
+                        <div class="comment rounded-3">
+                            <p class="mb-3 font16-14 lh-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                            <div class="d-flex align-items-center">
+                                <img class="rounded-circle" src="img/profile1.webp" alt="">
+                                <div class="ms-3">
+                                    <h6 class="font18-14">Maria Hernandex</h6>
+                                    <p class="pink font16-12">UX Manager</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-2 commentWidth d-none d-sm-inline-block">
+                        <div class="comment rounded-3">
+                            <p class="mb-3 font16-14 lh-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                            <div class="d-flex align-items-center">
+                                <img class="rounded-circle" src="img/profile2.webp" alt="">
+                                <div class="ms-3">
+                                    <h6 class="font18-14">Jacqueline Myers</h6>
+                                    <p class="pink font16-12">UX Manager</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sec6" class="py-5 position-relative text-light">
+            <div id="sec6img" class="rLinearBg"></div>
+            <div class="container">
+                <div class="text-center py-4">
+                    <p class="font16= mb-1">OUR BLOG</p>
+                    <h4 class="font38-26">LATEST NEWS</h4>
+                </div>
+                <div class="row">
+                    <div class="sec6card position-relative col-12 col-md-6 col-lg-4">
+                        <div class="bg-light rounded-3 overflow-hidden text-center">
+                            <div class="sec6img">
+                                <img class="w-100" src="img/card1.webp" alt="">
+                            </div>
+                            <div class="p-3 mb-4">
+                                <a href="" class="hoverP text-dark font20 text-dark">Street Food Convention</a>
+                                <div class="gray font14-12 gray py-2">
+                                    <a href="" class="hoverP"><i class="fa-solid fa-alarm-clock"></i> January 14, 2019</a>
+                                    <a href="" class="hoverP"><i class="fa-solid fa-user"></i> Laura Green</a>
+                                </div>
+                                <p class="font16 text-secondary">Street Food Convention will showcase products like Packed food, beef and lamb, street food.</p>
+                            </div>
+                        </div>
+                        <div class="circleBtn position-absolute">
+                            <a href="" class="linearBg d-inline-block rounded-circle border border-light"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="sec6card position-relative col-12 col-md-6 col-lg-4">
+                        <div class="bg-light rounded-3 overflow-hidden text-center">
+                            <div class="sec6img">
+                                <img class="w-100" src="img/card2.webp" alt="">
+                            </div>
+                            <div class="p-3 mb-4">
+                                <a href="" class="hoverP text-dark font20 text-dark">Tedx Moscow Conference</a>
+                                <div class="gray font14-12 gray py-2">
+                                    <a href="" class="hoverP"><i class="fa-solid fa-alarm-clock"></i> January 14, 2019</a>
+                                    <a href="" class="hoverP"><i class="fa-solid fa-user"></i> Laura Green</a>
+                                </div>
+                                <p class="font16 text-secondary">Street Food Convention will showcase products like Packed food, beef and lamb, street food.</p>
+                            </div>
+                        </div>
+                        <div class="circleBtn position-absolute">
+                            <a href="" class="linearBg d-inline-block rounded-circle border border-light"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="sec6card position-relative col-12 col-md-6 col-lg-4">
+                        <div class="bg-light rounded-3 overflow-hidden text-center">
+                            <div class="sec6img">
+                                <img class="w-100" src="img/card3.webp" alt="">
+                            </div>
+                            <div class="p-3 mb-4">
+                                <a href="" class="hoverP text-dark font20 text-dark">Los Angeles Institute</a>
+                                <div class="gray font14-12 gray py-2">
+                                    <a href="" class="hoverP"><i class="fa-solid fa-alarm-clock"></i> January 14, 2019</a>
+                                    <a href="" class="hoverP"><i class="fa-solid fa-user"></i> Laura Green</a>
+                                </div>
+                                <p class="font16 text-secondary">Street Food Convention will showcase products like Packed food, beef and lamb, street food.</p>
+                            </div>
+                        </div>
+                        <div class="circleBtn position-absolute">
+                            <a href="" class="linearBg d-inline-block rounded-circle border border-light"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sec7" class="darkBlueBg text-light py-5">
+            <div class="container">
+                <div class="text-center py-4">
+                    <p class="font16= mb-1 pink">HAVE QUESTION?</p>
+                    <h4 class="font38-26">CONTACT US</h4>
+                </div>
+                <div class="row d-flex justify-content-between py-4">
+                    <div class="col-12 col-sm-3">
+                        <div class="mb-5">
+                            <div class="mb-3">
+                                <p class="gray font16 mb-1">Address:</p>
+                                <h6 class="font18-16-14">184 Main Collins Street</h6>
+                            </div>
+                            <div class="mb-3">
+                                <p class="gray font16 mb-1">Phone:</p>
+                                <h6 class="font18-16-14">(226) 446 9371</h6>
+                            </div>
+                            <div class="mb-3">
+                                <p class="gray font16 mb-1">Email:</p>
+                                <h6 class="font18-16-14">confer@gmail.com</h6>
+                            </div>
+                            <div class="mb-3">
+                                <p class="gray font16 mb-1">Website:</p>
+                                <h6 class="font18-16-14">www.confer.com</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-8">
+                        <div id="contact" class="p-4 rounded-3">
+                            <form class="row">
+                                <div class="mb-4 col-12 col-lg-6">
+                                    <input class="w-100 py-1 bg-transparent" type="text" placeholder="Your Name">
+                                </div>
+                                <div class="mb-4 col-12 col-lg-6">
+                                    <input class="w-100 py-1 bg-transparent" type="text" placeholder="Last Name">
+                                </div>
+                                <div class="mb-4 col-12 col-lg-6">
+                                    <input class="w-100 py-1 bg-transparent" type="text" placeholder="E-Mail">
+                                </div>
+                                <div class="mb-4 col-12 col-lg-6">
+                                    <input class="w-100 py-1 bg-transparent" type="text" placeholder="Your Number">
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="w-100 py-1 bg-transparent" rows="2">Your Message</textarea>
+                                </div>
+                                <div class="pt-2">
+                                    <button class="btn linearBtn linearBg font14 f-right position-relative m-2" type="submit">
+                                        <div class="linearBtnA position-absolute top-0 start-0"></div>
+                                        <span class="position-relative">SEND MESSAGE <i class="fa-solid fa-arrow-right font12 pL5"></i></span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="darkerBlueBg gray pt-5 pb-4">
+        <div class="container pt-4">
+            <div class="row d-flex">
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <a href=""><img src="img/logo.webp" alt=""></a>
+                    <p class="font14 my-2 lh-3 pe-2">To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain.</p>
+                    <div id="socialF" class="text-light font14 py-2">
+                        <a href="" class="border-gray rounded-circle p-1 me-2 footIcon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="" class="border-gray rounded-circle p-1 me-2 footIcon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="" class="border-gray rounded-circle p-1 me-2 footIcon"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="" class="border-gray rounded-circle p-1 me-2 footIcon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 font14 mb-4">
+                    <h5 class="text-light font20 mb-3">Contact</h5>
+                    <p class="mb-2 d-block"><i class="fa-solid fa-map"></i> 184 Main Collins Street</p>
+                    <p class="mb-2 d-block"><i class="fa-solid fa-phone"></i> (226) 446 9371</p>
+                    <p class="mb-2 d-block"><i class="fa-solid fa-envelope"></i> confer@gmail.com</p>
+                    <p class="mb-2 d-block"><i class="fa-solid fa-earth-americas"></i> www.confer.com</p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 font14 mb-4">
+                    <h5 class="text-light font20 mb-3">Workshops</h5>
+                    <p class="mb-3"><a href="" class="footLink">OSHA Compliance</a></p>
+                    <p class="mb-3"><a href="" class="footLink">Microsoft Excel Basics</a></p>
+                    <p class="mb-3"><a href="" class="footLink">Forum Speaker Series</a></p>
+                    <p class="mb-3"><a href="" class="footLink">Tedx Moscow Conference</a></p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 px-3 mb-4">
+                    <h5 class="text-light font20 mb-2">Gallery</h5>
+                    <div class="row footerImg px-2">
+                        <div class="col-4 p-1">
+                            <div class="imgHover">
+                                <div></div>
+                                <img class="" src="img/gallery1.webp" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4 p-1">
+                            <div class="imgHover">
+                                <div></div>
+                                <img class="" src="img/gallery2.webp" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4 p-1">
+                            <div class="imgHover">
+                                <div></div>
+                                <img class="" src="img/gallery3.webp" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4 p-1">
+                            <div class="imgHover">
+                                <div></div>
+                                <img class="" src="img/gallery4.webp" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4 p-1">
+                            <div class="imgHover">
+                                <div></div>
+                                <img class="" src="img/gallery5.webp" alt="">
+                            </div>
+                        </div>
+                        <div class="col-4 p-1">
+                            <div class="imgHover">
+                                <div></div>
+                                <img class="" src="img/gallery6.webp" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="grayBg my-1"/>
+            <div class="footBot row d-flex font14 mt-3">
+                <div class="col-12 col-md-6">
+                    <p>Copyright &copy;2025 All rights reserved | This template is made with <span class="font20">♡</span> by <a href="" class="text-light footLinkPink">Colorlib</a> </p>
+                </div>
+                <div class="footBotTerms col-12 col-md-6 d-flex">
+                    <p class="me-3"><a href="" class="d-flex align-items-center footLink"><i class="me-1 font5 purple fa-solid fa-circle"></i> Terms of Service</a></p>
+                    <p><a href="" class="d-flex align-items-center footLink"> <i class="me-1 font5 purple fa-solid fa-circle"></i>Privacy Policy</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
